@@ -60,7 +60,7 @@ const db = () => {
 const save = d => fs.writeFileSync(path.join(__dirname, 'data.json'), J.stringify(d, null, 2))
 
 async function link(email) {
-  const c1 = { identifier: email, continueUri: 'http://localhost' }
+  const c1 = { identifier: email, continueUri: 'http://amprem.kynoey.my.id' }
   const c2 = {
     requestType: 6,
     email: email,
@@ -120,7 +120,7 @@ async function auth(email, raw) {
 }
 
 async function pro(id) {
-  const o = 'neo-' + crypto.randomBytes(6).toString('hex')
+  const o = 'kyuu-' + crypto.randomBytes(6).toString('hex')
   const b = {
     data: {
       productId: 'am.full.sub.annual.19q4',
